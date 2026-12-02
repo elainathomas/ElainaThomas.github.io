@@ -13,6 +13,7 @@ header:
 redirect_from: 
   - /about/
   - /about.html
+cursor: euglena
 ---
 
 ## About

@@ -10,6 +10,7 @@ header:
   overlay_color: "#0b3a53"
   overlay_filter: "rgba(4, 30, 48, 0.6)"
   hero_class: "page__hero--slim"
+cursor: diatom
 ---
 
 {% include base_path %}

@@ -19,4 +19,14 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap">
 
+<!-- Per-page plankton mouse pointer (see _data/cursors.yml) -->
+{% if page.cursor and site.data.cursors[page.cursor] %}
+  {% assign cur = site.data.cursors[page.cursor] %}
+  <style>
+    :root:root, :root:root body {
+      cursor: url("{{ base_path }}/images/cursor-{{ page.cursor }}.svg") {{ cur.x }} {{ cur.y }}, url("{{ base_path }}/images/cursor-{{ page.cursor }}.png") {{ cur.x }} {{ cur.y }}, auto;
+    }
+  </style>
+{% endif %}
+
 <!-- end custom head snippets -->

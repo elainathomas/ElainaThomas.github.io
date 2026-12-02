@@ -1,0 +1,9 @@
+# Mouse pointers drawn for this site. x/y is the "hotspot": the pixel that
+# does the clicking (the front tip of the cell, or the centre for Volvox).
+# Pick one on a page with front matter like:  cursor: euglena
+dinoflagellate: { x: 7, y: 7 }
+euglena:        { x: 8, y: 8 }
+paramecium:     { x: 8, y: 8 }
+volvox:         { x: 16, y: 16 }
+amoeba:         { x: 3, y: 3 }
+diatom:         { x: 7, y: 7 }
