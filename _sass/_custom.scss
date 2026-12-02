@@ -102,6 +102,20 @@ h1, h2, h3, .page__title {
     font-weight: 500;
     opacity: 0.95;
   }
+
+  /* On wide screens the profile photo sits in a fixed left-hand column, so
+     line the banner text up with the main text column instead of under it. */
+  .wrapper {
+    @include container;
+
+    @include breakpoint($large) {
+      padding-left: calc(20.5% + 1em);
+    }
+
+    @include breakpoint($x-large) {
+      max-width: $x-large;
+    }
+  }
 }
 
 .page__hero-caption {
