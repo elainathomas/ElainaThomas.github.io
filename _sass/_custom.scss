@@ -1,0 +1,231 @@
+/* ==========================================================================
+   CUSTOM STYLES – ocean palette, homepage hero, research cards
+   Loaded last from assets/css/main.scss so it overrides the theme.
+   ========================================================================== */
+
+:root {
+  --ocean-deep    : #0b3a53;
+  --ocean-teal    : #0f6d82;
+  --ocean-sea     : #2a9d8f;
+  --ocean-foam    : #e8f3f5;
+  --card-bg       : #ffffff;
+  --card-shadow   : 0 1px 2px rgba(11, 58, 83, 0.06), 0 4px 14px rgba(11, 58, 83, 0.06);
+}
+
+html[data-theme="dark"] {
+  --ocean-foam    : #16303d;
+  --card-bg       : #152a36;
+  --card-shadow   : 0 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Headings ---------------------------------------------------------------- */
+
+h1, h2, h3, .page__title {
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.page__content h2 {
+  border-bottom: none;
+  padding-bottom: 0;
+  margin-top: 2em;
+  position: relative;
+
+  &::after {
+    content: "";
+    display: block;
+    width: 2.5rem;
+    height: 3px;
+    margin-top: 0.45rem;
+    border-radius: 2px;
+    background: linear-gradient(90deg, var(--ocean-teal), var(--ocean-sea));
+  }
+}
+
+/* Links ------------------------------------------------------------------- */
+
+.page__content a {
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
+
+/* Masthead ---------------------------------------------------------------- */
+
+.masthead {
+  box-shadow: 0 1px 8px rgba(11, 58, 83, 0.08);
+
+  &::after { display: none; }
+}
+
+.masthead__menu-item a {
+  transition: color 0.15s ease;
+}
+
+.masthead__menu-item:not(.selected):not(.masthead__menu-item--lg) a:hover {
+  color: var(--global-base-color);
+}
+
+.masthead__menu-item.selected a,
+.masthead__menu-item.selected a:hover {
+  border-bottom-color: var(--global-base-color);
+}
+
+.masthead__menu-item--lg a {
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 1.15em;
+  font-weight: 600;
+}
+
+/* Homepage hero ----------------------------------------------------------- */
+
+.page__hero--overlay {
+  padding: 5.5em 0 5em;
+  background-position: center 40%;
+  margin-bottom: 2.5em;
+
+  .page__title {
+    font-size: 2.4em;
+    margin-bottom: 0.25em;
+
+    @media (min-width: 37.5em) {
+      font-size: 3.2em;
+    }
+  }
+
+  .page__lead {
+    font-size: 1.05em;
+    font-weight: 500;
+    opacity: 0.95;
+  }
+}
+
+.page__hero-caption {
+  opacity: 0.75;
+  font-family: "Inter", sans-serif;
+  background: rgba(0, 0, 0, 0.55);
+
+  a { text-decoration: underline; }
+}
+
+/* Sidebar / author profile ------------------------------------------------ */
+
+.author__avatar img {
+  box-shadow: 0 0 0 3px var(--global-bg-color), 0 0 0 5px var(--ocean-sea);
+  border: none !important;
+  padding: 0 !important;
+}
+
+.author__name {
+  font-family: "Fraunces", Georgia, serif;
+  font-weight: 600;
+}
+
+.author__urls a {
+  transition: color 0.15s ease;
+
+  &:hover { color: var(--global-base-color); }
+}
+
+/* Notices ----------------------------------------------------------------- */
+
+.notice--info {
+  background: var(--ocean-foam) !important;
+  border-left: 4px solid var(--ocean-teal);
+  border-radius: 6px;
+  box-shadow: none;
+  color: var(--global-text-color) !important;
+  font-size: 0.9em !important;
+}
+
+/* Research cards on the homepage ----------------------------------------- */
+
+.research-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 1.1rem;
+  margin: 1.25em 0 2em;
+}
+
+.research-card {
+  background: var(--card-bg);
+  border: 1px solid var(--global-border-color);
+  border-top: 4px solid var(--ocean-teal);
+  border-radius: 8px;
+  box-shadow: var(--card-shadow);
+  padding: 1.1rem 1.15rem 0.9rem;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+
+  &:nth-child(2) { border-top-color: var(--ocean-sea); }
+  &:nth-child(3) { border-top-color: var(--ocean-deep); }
+
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(11, 58, 83, 0.12);
+  }
+
+  h3 {
+    margin: 0 0 0.5em;
+    font-size: 1.1em;
+  }
+
+  p {
+    font-size: 0.85em;
+    line-height: 1.55;
+    margin: 0 0 0.75em;
+  }
+
+  .research-card__links {
+    margin-top: auto;
+    margin-bottom: 0;
+    font-weight: 600;
+    font-size: 0.8em;
+  }
+}
+
+/* Lists of publications, talks and teaching ------------------------------ */
+
+.archive .list__item {
+  .archive__item {
+    padding: 0.2em 0 0.2em 1em;
+    border-left: 3px solid var(--global-border-color);
+    margin-bottom: 1.4em;
+    transition: border-color 0.15s ease;
+
+    &:hover { border-left-color: var(--ocean-sea); }
+  }
+
+  .archive__item-title {
+    margin-top: 0.4em;
+    font-size: 1.05em;
+    line-height: 1.35;
+  }
+}
+
+.talk-type {
+  display: inline-block;
+  font-size: 0.72em;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--ocean-teal);
+  background: var(--ocean-foam);
+  border-radius: 999px;
+  padding: 0.1em 0.65em;
+  margin-right: 0.35em;
+  vertical-align: 0.1em;
+}
+
+html[data-theme="dark"] .talk-type { color: #8fd8e8; }
+
+/* Footer ------------------------------------------------------------------ */
+
+.page__footer {
+  border-top: 1px solid var(--global-border-color);
+}
