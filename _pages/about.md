@@ -1,7 +1,7 @@
 ---
 permalink: /
 title: "Elaina Thomas"
-seo_title: "Elaina Thomas | Marine Microbial Ecologist, University of Washington"
+seo_title: "Elaina Thomas – Marine Microbial Ecologist, University of Washington"
 excerpt: "Marine microbial ecologist · NSF Graduate Research Fellow · PhD Candidate, Armbrust Lab, University of Washington"
 description: "Elaina Thomas is a marine microbial ecologist and NSF Graduate Research Fellow in the Armbrust Lab at the University of Washington, studying how ocean protists respond to their environment using metatranscriptomics, field incubations, and culture experiments."
 author_profile: true
