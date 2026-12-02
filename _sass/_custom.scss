@@ -292,11 +292,11 @@ html[data-theme="dark"] .talk-type { color: #8fd8e8; }
   border-top: 1px solid var(--global-border-color);
 }
 
-/* Copepod mouse pointer (original drawing). Links keep the normal hand and
+/* Dinoflagellate (Ceratium-style) mouse pointer (original drawing). Links keep the normal hand and
    text fields keep the text cursor so the site stays easy to use. */
 html,
 body {
-  cursor: url("../../images/cursor-copepod.svg") 7 7, url("../../images/cursor-copepod.png") 7 7, auto;
+  cursor: url("../../images/cursor-dinoflagellate.svg") 7 7, url("../../images/cursor-dinoflagellate.png") 7 7, auto;
 }
 
 a,
