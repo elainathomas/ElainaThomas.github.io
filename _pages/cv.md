@@ -5,6 +5,11 @@ permalink: /cv/
 author_profile: true
 redirect_from:
   - /resume
+header:
+  overlay_image: "nasa-pnw-phytoplankton-bloom-2022.jpg"
+  overlay_color: "#0b3a53"
+  overlay_filter: "rgba(4, 30, 48, 0.6)"
+  hero_class: "page__hero--slim"
 ---
 
 {% include base_path %}

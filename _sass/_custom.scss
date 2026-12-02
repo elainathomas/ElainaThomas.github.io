@@ -207,18 +207,66 @@ h1, h2, h3, .page__title {
 
 .archive .list__item {
   .archive__item {
-    padding: 0.2em 0 0.2em 1em;
-    border-left: 3px solid var(--global-border-color);
-    margin-bottom: 1.4em;
-    transition: border-color 0.15s ease;
+    background: var(--card-bg);
+    border: 1px solid var(--global-border-color);
+    border-left: 4px solid var(--ocean-teal);
+    border-radius: 8px;
+    box-shadow: var(--card-shadow);
+    padding: 0.4em 1.2em 0.3em;
+    margin-bottom: 1.1em;
+    transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
 
-    &:hover { border-left-color: var(--ocean-sea); }
+    &:hover {
+      transform: translateY(-1px);
+      border-left-color: var(--ocean-sea);
+      box-shadow: 0 6px 20px rgba(11, 58, 83, 0.12);
+    }
   }
 
   .archive__item-title {
-    margin-top: 0.4em;
+    margin-top: 0.5em;
     font-size: 1.05em;
     line-height: 1.35;
+  }
+}
+
+/* Year headings and section headings on list pages */
+.archive > h2,
+.archive .archive__subtitle {
+  font-family: "Fraunces", Georgia, serif;
+  color: var(--ocean-deep);
+  border-bottom: none;
+  margin-top: 1.6em;
+}
+
+html[data-theme="dark"] .archive > h2 { color: #bfe6ee; }
+
+/* Softer section dividers (CV and Publications) */
+.archive > hr {
+  border: 0;
+  height: 1px;
+  margin: 2em 0 1em;
+  background: linear-gradient(90deg, var(--ocean-sea), rgba(42, 157, 143, 0));
+}
+
+/* Slim banner used on Publications, Talks, Teaching and CV */
+.page__hero--overlay.page__hero--slim {
+  padding: 2.75em 0 2.5em;
+  background-position: center 30%;
+  margin-bottom: 1.5em;
+
+  .page__title {
+    font-size: 2em;
+    margin-bottom: 0.15em;
+
+    @media (min-width: 37.5em) {
+      font-size: 2.5em;
+    }
+  }
+
+  .page__lead {
+    font-size: 0.95em;
+    margin-bottom: 0;
   }
 }
 
