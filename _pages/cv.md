@@ -24,7 +24,9 @@ Seattle, WA
 <egthomas@uw.edu>  
 [Google Scholar](https://scholar.google.com/citations?user=wRwhrWsAAAAJ&hl=en&oi=ao) · [GitHub](https://github.com/elainathomas)
 
-Environmental microbial ecologist integrating metatranscriptomics, field incubations, and culture experiments to understand how marine microbes respond to their environment. My current work focuses on protist–organic matter interactions, coupling field-derived transcriptomes with culture growth and eventual isotope-labeled organic matter experiments to quantify physiological responses and trace organic matter uptake and fate via osmotrophy. I am seeking a postdoctoral position to develop mass spectrometry and metabolomics skills and continue investigating microbe–biogeochemical interactions. 
+<a href="{{ base_path }}/files/cv.pdf" class="btn btn--primary"><i class="fas fa-file-pdf" aria-hidden="true"></i> Download CV (PDF)</a>
+
+I am an environmental microbial ecologist integrating metatranscriptomics, field incubations, and culture experiments to understand how marine microbes respond to their environment. My current work focuses on protist–organic matter interactions, coupling field-derived transcriptomes with culture growth and isotope-labeled organic matter experiments to quantify physiological responses and trace organic matter uptake and fate via osmotrophy. I am seeking a postdoctoral position in marine microbial ecology. I am particularly interested in developing mass spectrometry and metabolomics skills and continuing to investigate microbe–biogeochemical interactions. 
 
 ---
 
@@ -114,15 +116,13 @@ Julia A. Jones, Rebecca Hutchinson, Andy Moldenke, Vera Pfeiffer, Edward Heldero
 
 ## Presentations
 
+**Elaina Thomas.** Nutrient status modulates organic C and N metabolism (gene transcription and growth response) in surface ocean protists: integrating field metatranscriptomes with a glycine betaine addition experiment. In-person poster. *Gordon Research Seminar and Conference on Marine Microbes*. 2026. 
+
 **Elaina Thomas.** Trophic response of protists to latitudinal and depth-driven changes in their environment. Virtual and in-person poster. *Simons Collaboration on Ocean Processes and Ecology Annual Meeting*. 2024. 
 
 **Elaina Thomas.** Mixotrophic protists employ diverse strategies in response to nutrients and light across the North Pacific. Oral presentation. *Ocean Sciences*. 2024. 
 
 **Elaina Thomas.** Machine learning elucidates the diverse trophic responses of protists to latitudinal and depth-driven changes in their environment. Virtual and in-person poster. *Simons Collaboration on Ocean Processes and Ecology Annual Meeting*. 2023. 
-
-**Elaina Thomas.** Predicted trophic mode of protists across nutrient, temperature, and light conditions of the North Pacific. Oral presentation. *University of Washington Biological Oceanography Seminar*. 2023. 
-
-**Elaina Thomas.** Predicted trophic mode of protists at the surface and deep chlorophyll maximum of the North Pacific. Oral presentation. *University of Washington Oceanography Graduate Symposium*. 2022. 
 
 **Elaina Thomas.** Predicted trophic mode of protists at the surface and DCM of the subtropical gyre and transition zone. Virtual poster. *Simons Collaboration on Ocean Processes and Ecology Annual Meeting*. 2022. 
 
@@ -158,12 +158,13 @@ Julia A. Jones, Rebecca Hutchinson, Andy Moldenke, Vera Pfeiffer, Edward Heldero
 
 ## Outreach
 
-- **Presenter**, “How your data science skills can be used for biological research.” Two oral presentations. *University of Washington Youth and Teen Programs Introduction to Math Modeling.* August 6, 2025 and July 23, 2025.   
+- **Presenter**, *University of Washington Youth and Teen Programs Introduction to Math Modeling.* August 5, 2026.   
+- **Presenter**, *University of Washington Youth and Teen Programs Introduction to Math Modeling.* August 6, 2025 and July 23, 2025.   
 - **STEM professional mentor**, Letters to a Pre-Scientist. 2025, 2021.   
 - **Presenter**, “How your math modeling and data science skills can be used for biological research.” Two oral presentations. *University of Washington Youth and Teen Programs Introduction to Math Modeling.* August 22, 2024.   
 - **Demo leader**, Wedgwood Elementary School Science Night. April 26, 2024.   
 - **NSF GRFP peer reviewer**, University of Washington. 2024, 2023, 2022.   
-- **Presenter**, “Introduction to data science in biology: how I leverage bioinformatics and machine learning to study the trophic mode oceanic protists.” Oral presentation. *University of Washington Data Science in Oceanography Undergraduate Summer Program*. August 8, 2024.   
+- **Presenter**, *University of Washington Data Science in Oceanography Undergraduate Summer Program*. August 8, 2024.   
 - **Presenter**, University of Washington Data Science in Oceanography Undergraduate Summer Program. August 2023.   
 - **Demo leader**, University of Washington Aquatic Sciences Open House. May 21, 2023 (582 visitors).   
 - **Mentor**, Graduate Application Mentorship Program mentor, University of Washington. 2021, 2022.   
@@ -176,10 +177,10 @@ Julia A. Jones, Rebecca Hutchinson, Andy Moldenke, Vera Pfeiffer, Edward Heldero
 
 ## Department service
 
-- **Banse committee organizer.** September 2025–present.   
-- **DEI committee member.** 2025–present.   
-- **Biological Oceanography note taker for faculty meetings.** August 2024–present.   
-- **Academic and Recreational Graduate Oceanographers.** September 2024–present.   
+- **Banse committee organizer.** September 2025–August 2026.   
+- **DEI committee member.** 2025.   
+- **Biological Oceanography note taker for faculty meetings.** August 2024–June 2026.   
+- **Academic and Recreational Graduate Oceanographers.** September 2024–August 2026.   
 - **Organizer of presentations to prospective graduate students.** March 7, 2024.   
 - **Helped coordinate Ocean Memory Workshop.** 2023. 
 
