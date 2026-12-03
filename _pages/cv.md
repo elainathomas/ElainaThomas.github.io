@@ -26,7 +26,7 @@ Seattle, WA
 
 <a href="{{ base_path }}/files/cv.pdf" class="btn btn--primary"><i class="fas fa-file-pdf" aria-hidden="true"></i> Download CV (PDF)</a>
 
-I am an environmental microbial ecologist integrating metatranscriptomics, field incubations, and culture experiments to understand how marine microbes respond to their environment. My current work focuses on protist–organic matter interactions, coupling field-derived transcriptomes with culture growth and isotope-labeled organic matter experiments to quantify physiological responses and trace organic matter uptake and fate via osmotrophy. I am seeking a postdoctoral position in marine microbial ecology. I am particularly interested in developing mass spectrometry and metabolomics skills and continuing to investigate microbe–biogeochemical interactions. 
+I am an environmental microbial ecologist integrating metatranscriptomics, field incubations, and culture experiments to understand how marine microbes respond to their environment. My current work focuses on protist–organic matter interactions, coupling field-derived transcriptomes with culture growth and isotope-labeled organic matter experiments to quantify physiological responses and trace organic matter uptake and fate via osmotrophy. I am seeking a postdoctoral position in microbial ecology. I am particularly interested in developing mass spectrometry and metabolomics skills and continuing to investigate microbe–biogeochemical interactions. 
 
 ---
 
