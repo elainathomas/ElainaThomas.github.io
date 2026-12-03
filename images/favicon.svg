@@ -1,23 +1,25 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <title>Pennate diatom</title>
+  <title>Euglena</title>
   <rect width="64" height="64" rx="14" fill="#0b3a53"/>
-  <g transform="translate(32 32) scale(0.9) rotate(-45) translate(-32 -32)" stroke-linecap="round" stroke-linejoin="round">
-    <!-- lanceolate valve -->
-    <path d="M32 3 C39.5 13 41 23 41 32 C41 41 39.5 51 32 61 C24.5 51 23 41 23 32 C23 23 24.5 13 32 3 Z"
-      fill="#c9ead8" stroke="#ffffff" stroke-width="2.8"/>
-    <!-- striae -->
-    <g stroke="#2a9d8f" stroke-width="1.6">
-      <path d="M27.6 12 L30.2 12 M33.8 12 L36.4 12"/>
-      <path d="M26.3 17 L30.2 17 M33.8 17 L37.7 17"/>
-      <path d="M25.5 22 L30.2 22 M33.8 22 L38.5 22"/>
-      <path d="M25.1 27 L30.2 27 M33.8 27 L38.9 27"/>
-      <path d="M25.1 37 L30.2 37 M33.8 37 L38.9 37"/>
-      <path d="M25.5 42 L30.2 42 M33.8 42 L38.5 42"/>
-      <path d="M26.3 47 L30.2 47 M33.8 47 L37.7 47"/>
-      <path d="M27.6 52 L30.2 52 M33.8 52 L36.4 52"/>
+  <g transform="translate(32 32) scale(0.88) rotate(-45) translate(-32 -32)" stroke-linecap="round" stroke-linejoin="round">
+    <!-- flagellum -->
+    <path d="M33 8 C40 5 46 9 44 17 C42.5 23 48 27 53 24" fill="none" stroke="#ffffff" stroke-width="2.6"/>
+    <!-- spindle-shaped cell -->
+    <path d="M32 5 C38.5 9 41.2 19 40.8 30 C40.4 40 37.2 50 32 60 C26.8 50 23.6 40 23.2 30 C22.8 19 25.5 9 32 5 Z"
+      fill="#cfe59a" stroke="#ffffff" stroke-width="2.8"/>
+    <!-- eyespot -->
+    <circle cx="30" cy="13.5" r="2.6" fill="#d6453d"/>
+    <!-- nucleus -->
+    <circle cx="32" cy="31" r="4.4" fill="#7fb04a" stroke="#0b3a53" stroke-width="1.2"/>
+    <!-- chloroplasts -->
+    <g fill="#4f8f3a">
+      <ellipse cx="27.8" cy="21" rx="1.9" ry="2.9"/>
+      <ellipse cx="36.2" cy="22" rx="1.9" ry="2.9"/>
+      <ellipse cx="27.2" cy="31" rx="1.6" ry="2.6"/>
+      <ellipse cx="36.8" cy="31.5" rx="1.6" ry="2.6"/>
+      <ellipse cx="28.6" cy="40.5" rx="1.9" ry="2.9"/>
+      <ellipse cx="35.6" cy="41" rx="1.9" ry="2.9"/>
+      <ellipse cx="32" cy="49" rx="1.7" ry="2.7"/>
     </g>
-    <!-- raphe and central nodule -->
-    <path d="M32 8 L32 28.5 M32 35.5 L32 56" stroke="#0b3a53" stroke-width="1.6"/>
-    <rect x="28.6" y="28.6" width="6.8" height="6.8" rx="2" fill="#2a9d8f" stroke="#0b3a53" stroke-width="1.2"/>
   </g>
 </svg>
