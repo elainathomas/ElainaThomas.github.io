@@ -1,12 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <title>Dinoflagellate</title>
+  <title>Pennate diatom</title>
   <rect width="64" height="64" rx="14" fill="#0b3a53"/>
-  <g transform="translate(32 32) scale(0.86) rotate(-35) translate(-32 -32)" stroke-linejoin="round" stroke-linecap="round">
-    <!-- Ceratium-style cell: apical horn, rounded body, two antapical horns -->
-    <path d="M32 4 C33.6 10 34.2 16 34.8 22 C40.6 22.6 44.6 26.4 44.4 32 C44.3 35.6 42.8 38.2 41.4 39.6 L46.6 56 C46.9 57.4 45.6 58 44.9 56.8 L37.6 43.2 C35 44.4 29.6 44.4 26.8 43 L19.2 59 C18.5 60.2 17.1 59.7 17.4 58.4 L22.6 39.2 C20.4 37.2 19.5 34.4 19.6 31.6 C19.9 26.2 23.8 22.6 29.2 22 C29.8 16 30.4 10 32 4 Z"
-      fill="#e0a64a" stroke="#ffffff" stroke-width="2.6"/>
-    <!-- girdle groove -->
-    <path d="M20.4 31 Q32 36.4 43.6 30.6" fill="none" stroke="#0b3a53" stroke-width="3"/>
-    <path d="M20.4 31 Q32 36.4 43.6 30.6" fill="none" stroke="#5cc6de" stroke-width="1.4"/>
+  <g transform="translate(32 32) scale(0.9) rotate(-45) translate(-32 -32)" stroke-linecap="round" stroke-linejoin="round">
+    <!-- lanceolate valve -->
+    <path d="M32 3 C39.5 13 41 23 41 32 C41 41 39.5 51 32 61 C24.5 51 23 41 23 32 C23 23 24.5 13 32 3 Z"
+      fill="#c9ead8" stroke="#ffffff" stroke-width="2.8"/>
+    <!-- striae -->
+    <g stroke="#2a9d8f" stroke-width="1.6">
+      <path d="M27.6 12 L30.2 12 M33.8 12 L36.4 12"/>
+      <path d="M26.3 17 L30.2 17 M33.8 17 L37.7 17"/>
+      <path d="M25.5 22 L30.2 22 M33.8 22 L38.5 22"/>
+      <path d="M25.1 27 L30.2 27 M33.8 27 L38.9 27"/>
+      <path d="M25.1 37 L30.2 37 M33.8 37 L38.9 37"/>
+      <path d="M25.5 42 L30.2 42 M33.8 42 L38.5 42"/>
+      <path d="M26.3 47 L30.2 47 M33.8 47 L37.7 47"/>
+      <path d="M27.6 52 L30.2 52 M33.8 52 L36.4 52"/>
+    </g>
+    <!-- raphe and central nodule -->
+    <path d="M32 8 L32 28.5 M32 35.5 L32 56" stroke="#0b3a53" stroke-width="1.6"/>
+    <rect x="28.6" y="28.6" width="6.8" height="6.8" rx="2" fill="#2a9d8f" stroke="#0b3a53" stroke-width="1.2"/>
   </g>
 </svg>
